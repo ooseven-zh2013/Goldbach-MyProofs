@@ -8,6 +8,7 @@
 - 科研成果页（卡片风格来源）：<https://www.goldbach.tech/?view=papers&lang=zh>
 - 官方 CLI：<https://github.com/Goldbach-Proofs/goldbach-proofs-cli>
 - 证明仓库：<https://github.com/CGandGameEngineLearner/goldbach-proofs>
+- 本扩展仓库：<https://github.com/ooseven-zh2013/Goldbach-MyProofs>
 
 > 本扩展是面向 Goldbach 平台用户的第三方社区工具，并非官方出品；仅通过 goldbach.tech 的公开接口读取数据，不读取或保存任何 Cookie、令牌。
 
@@ -15,7 +16,7 @@
 
 1. 打开 Chrome/Edge 的扩展管理页：`chrome://extensions`（Edge 为 `edge://extensions`）。
 2. 打开右上角「开发者模式」。
-3. 点击「加载已解压的扩展程序」，选择本文件夹 `goldbach-extension`。
+3. 点击「加载已解压的扩展程序」，选择本文件夹 `Goldbach-MyProofs`。
 4. 在地址栏右侧的扩展程序菜单里把「Goldbach 我的证明成果」固定到工具栏（可选）。点击工具栏图标会打开/切换到 goldbach.tech 的「我的成果」视图。
 
 ## 使用
