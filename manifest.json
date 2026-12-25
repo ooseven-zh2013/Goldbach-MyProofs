@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Goldbach 我的证明成果",
+  "short_name": "我的证明成果",
+  "version": "1.0.0",
+  "description": "在 goldbach.tech 顶部导航内嵌「我的证明成果」页面，按科研成果卡片样式展示已通过的题目，并自动跟随站点明暗主题与登录状态。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "打开 Goldbach 我的证明成果",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.goldbach.tech/*",
+    "https://goldbach.tech/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.goldbach.tech/*",
+        "https://goldbach.tech/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
